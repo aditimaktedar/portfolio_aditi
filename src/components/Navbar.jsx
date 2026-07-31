@@ -1,41 +1,45 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
-import { Sun, Moon } from 'lucide-react';
+import { Sun, Moon, Menu, X } from 'lucide-react';
 
 export default function Navbar({ darkMode, setDarkMode }) {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => setMenuOpen(false);
+
   return (
     <nav id="nav">
-      <Link to="/" className="nav-logo">Aditi Maktedar</Link>
+      <Link to="/" className="nav-logo" onClick={closeMenu}>AM</Link>
       
       <div className="nav-right">
-        <ul className="nav-links">
+        <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
           <li>
-            <NavLink to="/" end className={({ isActive }) => (isActive ? 'active' : '')}>
+            <NavLink to="/" end className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
               Home
             </NavLink>
           </li>
           <li>
-            <NavLink to="/about" className={({ isActive }) => (isActive ? 'active' : '')}>
+            <NavLink to="/about" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
               About
             </NavLink>
           </li>
           <li>
-            <NavLink to="/projects" className={({ isActive }) => (isActive ? 'active' : '')}>
+            <NavLink to="/projects" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
               Projects
             </NavLink>
           </li>
           <li>
-            <NavLink to="/skills" className={({ isActive }) => (isActive ? 'active' : '')}>
+            <NavLink to="/skills" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
               Skills
             </NavLink>
           </li>
           <li>
-            <NavLink to="/experience" className={({ isActive }) => (isActive ? 'active' : '')}>
+            <NavLink to="/experience" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
               Experience
             </NavLink>
           </li>
           <li>
-            <NavLink to="/contact" className={({ isActive }) => (isActive ? 'active' : '')}>
+            <NavLink to="/contact" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
               Contact
             </NavLink>
           </li>
@@ -47,15 +51,15 @@ export default function Navbar({ darkMode, setDarkMode }) {
           title={darkMode ? "Switch to Light Mode" : "Switch to Night Mode"}
           aria-label="Toggle Night Mode"
         >
-          {darkMode ? (
-            <>
-              <Sun size={15} /> 
-            </>
-          ) : (
-            <>
-              <Moon size={15} /> 
-            </>
-          )}
+          {darkMode ? <Sun size={16} /> : <Moon size={16} />}
+        </button>
+
+        <button 
+          className="mobile-menu-btn"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle Menu"
+        >
+          {menuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
       </div>
     </nav>
