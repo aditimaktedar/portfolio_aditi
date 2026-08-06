@@ -24,14 +24,6 @@ export default function Experience() {
             <p className="exp-desc">Managing delegate experience end-to-end for 100+ participants — onboarding communications, on-ground coordination, and visual promotions. Applied empathy-led, user-journey thinking to live event design, contributing to year-on-year registration growth.</p>
           </div>
         </div>
-        <div className="exp-item">
-          <div className="exp-date">2023 — Present</div>
-          <div className="exp-body">
-            <div className="exp-role">B.E. Computer Science &amp; Engineering</div>
-            <div className="exp-org">R.N. Shetty Institute of Technology, Bengaluru · CGPA 8.6</div>
-            <p className="exp-desc">Specialising in software systems, data structures, machine learning, and web technologies. Active in cross-disciplinary projects bridging frontend development with user-centred design.</p>
-          </div>
-        </div>
       </div>
     </section>
   );
