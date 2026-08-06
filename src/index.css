@@ -385,6 +385,86 @@ section { padding: 4rem 4rem 6rem; }
   text-transform: uppercase;
 }
 
+/* ── HOBBIES ── */
+.hobbies-container {
+  margin-top: 4rem;
+  padding-top: 3rem;
+  border-top: 1px dashed var(--rule);
+}
+
+.hobbies-header {
+  margin-bottom: 2rem;
+}
+
+.hobbies-subtitle {
+  font-family: var(--ff-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.hobbies-title {
+  font-family: var(--ff-display);
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.hobby-card {
+  background: var(--card);
+  padding: 1.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hobby-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-lt);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+.hobby-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.hobby-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent-bg);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.hobby-name {
+  font-family: var(--ff-display);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.hobby-details {
+  font-size: 0.9rem;
+  color: var(--ink-mid);
+  line-height: 1.6;
+}
+
 /* ── SKILLS ── */
 .skills-grid {
   display: grid;
@@ -729,6 +809,11 @@ footer span {
 
   .about-stats {
     grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .hobbies-grid {
+    grid-template-columns: 1fr;
     gap: 1rem;
   }
 

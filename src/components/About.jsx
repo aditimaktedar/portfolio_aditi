@@ -1,6 +1,30 @@
 import React from 'react';
+import { Trophy, Activity, BookOpen, Feather } from 'lucide-react';
 
 export default function About() {
+  const hobbies = [
+    {
+      title: "Badminton",
+      icon: Trophy,
+      details: "Won several hostel fest competitions, school-level competitions, and house competitions."
+    },
+    {
+      title: "Track & Field",
+      icon: Activity,
+      details: "Won competitions in hostel fest, represented school in CBSE clusters in 2022, and won 7+ competitions in school."
+    },
+    {
+      title: "Reading Books",
+      icon: BookOpen,
+      details: "Mostly thriller and crime novels — although I occasionally enter reading slumps, I thoroughly enjoy reading books."
+    },
+    {
+      title: "Writing",
+      icon: Feather,
+      details: "Expressing thoughts, creative ideas, and reflections through writing."
+    }
+  ];
+
   return (
     <section id="about">
       <div className="section-header">
@@ -32,6 +56,30 @@ export default function About() {
           </div>
         </div>
       </div>
+
+      <div className="hobbies-container">
+        <div className="hobbies-header">
+          <span className="hobbies-subtitle">Beyond Code &amp; Design</span>
+          <h3 className="hobbies-title">Hobbies &amp; Interests</h3>
+        </div>
+        <div className="hobbies-grid">
+          {hobbies.map((hobby, index) => {
+            const Icon = hobby.icon;
+            return (
+              <div key={index} className="hobby-card">
+                <div className="hobby-card-header">
+                  <div className="hobby-icon-wrapper">
+                    <Icon size={18} className="hobby-icon" />
+                  </div>
+                  <h4 className="hobby-name">{hobby.title}</h4>
+                </div>
+                <p className="hobby-details">{hobby.details}</p>
+              </div>
+            );
+          })}
+        </div>
+      </div>
     </section>
   );
 }
+
