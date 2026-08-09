@@ -7,6 +7,7 @@ import Work from './components/Work';
 import Skills from './components/Skills';
 import Experience from './components/Experience';
 import Contact from './components/Contact';
+import Writing from './components/Writing';
 import Footer from './components/Footer';
 
 // Helper component to scroll window to top on route change
@@ -48,6 +49,7 @@ export default function App() {
           <Route path="/projects" element={<Work />} />
           <Route path="/skills" element={<Skills />} />
           <Route path="/experience" element={<Experience />} />
+          <Route path="/writing" element={<Writing />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </main>

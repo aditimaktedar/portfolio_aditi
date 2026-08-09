@@ -39,6 +39,11 @@ export default function Navbar({ darkMode, setDarkMode }) {
             </NavLink>
           </li>
           <li>
+            <NavLink to="/writing" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
+              Writing
+            </NavLink>
+          </li>
+          <li>
             <NavLink to="/contact" className={({ isActive }) => (isActive ? 'active' : '')} onClick={closeMenu}>
               Contact
             </NavLink>
