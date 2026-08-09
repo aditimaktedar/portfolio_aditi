@@ -121,11 +121,6 @@ export default function Writing() {
 
         {/* Hero Header */}
         <div className="writing-header">
-          <div className="writing-badge-wrapper">
-            <span className="writing-sync-badge">
-              <Sparkles size={14} className="badge-sparkle" /> Live Substack Sync
-            </span>
-          </div>
 
           <h1 className="writing-title">Writing & Essays</h1>
           
