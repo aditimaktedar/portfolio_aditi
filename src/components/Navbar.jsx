@@ -9,7 +9,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
 
   return (
     <nav id="nav">
-      <Link to="/" className="nav-logo" onClick={closeMenu}>AM</Link>
+      <Link to="/" className="nav-logo" onClick={closeMenu}><img src="/aditi.jpg" alt="" />Aditi Maktedar</Link>
       
       <div className="nav-right">
         <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
@@ -63,6 +63,7 @@ export default function Navbar({ darkMode, setDarkMode }) {
           className="mobile-menu-btn"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle Menu"
+          aria-expanded={menuOpen}
         >
           {menuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
