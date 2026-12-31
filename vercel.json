@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/:page(about|projects|skills|experience|writing|contact)", "destination": "/index.html" }
+  ]
+}
